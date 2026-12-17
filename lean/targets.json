@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-112124-D660-FiniteExceptionsToTwiceTheEndpointBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e85b1516cdaefcf1def48e7b9f56b5688c2297c747e4052ef4e5e23661660fc9",
+      "source": {
+        "revision": "83f99a43e44ce82f2fc3064954812f83f6953083",
+        "path": "README.md",
+        "sha256": "680a594cf6b9aad22ed02403848ea07b1a2f7098a1d6e5957f82eba89f065c08",
+        "authors": [
+          "The Formal Conjectures Authors"
+        ],
+        "locator": "FormalConjectures/ErdosProblems/931.lean, lines 45–55, Erdos931.erdos_931.variants.additional_condition, commit 9bc65daced6ad17f08f3fada894af359ce75c38b.",
+        "prior_credit": "The Formal Conjectures Authors state the fixed-length finite-exception question at the cited commit. Paul Erdős suggested the strict twice-the-endpoint bound in 1976."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each fixed pair of natural number lengths $k_1\\ge k_2\\ge 3$, are there only finitely many pairs of nonnegative integer offsets $(n_1,n_2)$ satisfying\n$$\nn_1+k_1\\le n_2\\le 2(n_1+k_1)\n$$\nfor which the two products\n$$\n\\prod_{i=1}^{k_1}(n_1+i)\\qquad \\prod_{j=1}^{k_2}(n_2+j)\n$$\nhave the same set of prime divisors?",
+          "title": "Are exceptions to the twice-the-endpoint bound finite for consecutive products?",
+          "value": "This target asks whether each fixed pair of lengths admits only finitely many matching offset pairs whose second offset is between the first block’s endpoint and twice that endpoint, inclusive. The known zero-offset example establishes nonemptiness for one pair of lengths."
+        },
+        "zh": {
+          "statement": "对每组固定的自然数长度 $k_1\\ge k_2\\ge 3$，是否只有有限多个非负整数偏移对 $(n_1,n_2)$ 满足\n$$\nn_1+k_1\\le n_2\\le 2(n_1+k_1)\n$$\n并且下列两个乘积具有相同的素因子集合？\n$$\n\\prod_{i=1}^{k_1}(n_1+i)\\qquad \\prod_{j=1}^{k_2}(n_2+j)\n$$",
+          "title": "连续整数积的两倍端点界是否只有有限个例外",
+          "value": "本目标询问，对每组固定长度，当第二个偏移落在从第一段右端点到其两倍的闭区间内时，素因子集合相同的偏移对是否只有有限多个。已知的零偏移例子说明一组长度的例外集合非空。"
+        }
+      }
+    }
+  }
 }
